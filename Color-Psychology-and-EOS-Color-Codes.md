@@ -1,15 +1,30 @@
 Colours convey emotions, and this concept is at the heart of the psychology of colour. Each person will intrepret slightly differently but three psychological factors define these responses.
 
-# Visual Appeal
+### Visual Appeal
 When you look at a particular colour, or a combination of colours, do you find them visually appealing?
 
-# Emotional Appeal
+### Emotional Appeal
 When you look at colours, how do they make you feel?
 
-#Cultural Meaning 
+### Cultural Meaning 
 Certain colours are more likely to convey particular emotions and concepts than others. Using specific colours is the one of the easiest ways to set the mood on stage. Red, for example, is a colour that is often used to express feelings of danger, warmth or love, and is an intense colour. 
 
-#ETC's EOS Lighting System and Rosco Gel Codes 
+### ETC's EOS Lighting System and Rosco Gel Codes 
+Select the fixtures (Ch21 Shift + Color) 5/46`` will set that fixture to be as if it were a conventional with a Rosco R46 gel. 
+
+### Colour Fades
+By default, colors change in the default 
+
+
+### EOS DEFAULT COLOR PATHS
+1 Native 
+2 Gel 
+3 Sat Adjust
+4 CIE 
+5 RGB
+6 CMY
+7 Hue Sat
+8 Auto Dim
 
 
 ![Screenshot 2023-04-15 123634](https://user-images.githubusercontent.com/16905692/232250970-436c8c95-f28d-46a5-b049-b4e5b4af041a.png)
