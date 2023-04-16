@@ -13,7 +13,7 @@ Certain colours are more likely to convey particular emotions and concepts than 
 Select the fixtures `(Ch21 Shift + Color) 5/46` will set that fixture to be as if it were a conventional with a Rosco R46 gel. 
 
 ### Colour Fades
-By default, colors change in the default 
+By default, colors change in the default color path assigned to that fixture in the patch. 
 
 
 ### EOS DEFAULT COLOR PATHS
