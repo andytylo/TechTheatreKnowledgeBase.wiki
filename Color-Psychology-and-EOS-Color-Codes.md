@@ -1,4 +1,4 @@
-Colours convey emotions, and this concept is at the heart of the psychology of colour. Each person will intrepret slightly differently but three psychological factors define these responses.
+Colours convey emotions. Each person will interpret the use of colors slightly differently but three psychological factors define these responses;
 
 ### Visual Appeal
 When you look at a particular colour, or a combination of colours, do you find them visually appealing?
@@ -47,3 +47,6 @@ Red: love, danger, anger, passion, blood, Intense | warmth, fire, harvest, energ
 <!--EndFragment-->
 </body>
 </html>
+
+
+### Controllable Qualities of Light: INTENSITY, CONTRAST, ANGLE, COLOUR, TIMING, MOVEMENT and TEXTURE
