@@ -1,10 +1,24 @@
+Colours convey emotions, and this concept is at the heart of the psychology of colour. Each person will intrepret slightly differently but three psychological factors define these responses.
+
+# Visual Appeal
+When you look at a particular colour, or a combination of colours, do you find them visually appealing?
+
+# Emotional Appeal
+When you look at colours, how do they make you feel?
+
+#Cultural Meaning 
+Certain colours are more likely to convey particular emotions and concepts than others. Using specific colours is the one of the easiest ways to set the mood on stage. Red, for example, is a colour that is often used to express feelings of danger, warmth or love, and is an intense colour. 
+
+#ETC's EOS Lighting System and Rosco Gel Codes 
 
 
 ![Screenshot 2023-04-15 123634](https://user-images.githubusercontent.com/16905692/232250970-436c8c95-f28d-46a5-b049-b4e5b4af041a.png)
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+
 
 Red | Orange/Amber | Yellow | Green | Cyan | Blue | Purple | Magenta
 -- | -- | -- | -- | -- | -- | -- | --
