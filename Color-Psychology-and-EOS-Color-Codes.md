@@ -10,7 +10,7 @@ When you look at colours, how do they make you feel?
 Certain colours are more likely to convey particular emotions and concepts than others. Using specific colours is the one of the easiest ways to set the mood on stage. Red, for example, is a colour that is often used to express feelings of danger, warmth or love, and is an intense colour. 
 
 ### ETC's EOS Lighting System and Rosco Gel Codes 
-Select the fixtures (Ch21 Shift + Color) 5/46`` will set that fixture to be as if it were a conventional with a Rosco R46 gel. 
+Select the fixtures `(Ch21 Shift + Color) 5/46` will set that fixture to be as if it were a conventional with a Rosco R46 gel. 
 
 ### Colour Fades
 By default, colors change in the default 
