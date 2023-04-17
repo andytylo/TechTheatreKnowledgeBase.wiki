@@ -4,6 +4,7 @@ Please contribute any thoughts to the guide by adding to the discussion page.
 
 ### Recording Cues
 
+
 ### Changing Cues
 
 
@@ -12,11 +13,11 @@ Please contribute any thoughts to the guide by adding to the discussion page.
 Tracking only - tracks only the changes between cues, all other paramaters are inheritied from previous cues. This is EOS defaultk but a dangerous way to operate if you plan to update or modify cues in the future. Recommended to operate console for most purposes under Cue Only Mode, where discreet values are recorded for each instrument along the way. This is the easier, more simplified way of creating different cues in a list. 
 
 
-### Cue Settings 
+## Cue Options
 BLOCK - 
 
 
-### Advanced Cue Operations
+## Advanced Cue Operations
 
 - How to use Multi Cue Lists on EOS
 
