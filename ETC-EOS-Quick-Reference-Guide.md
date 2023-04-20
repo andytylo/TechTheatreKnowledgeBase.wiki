@@ -22,3 +22,8 @@ BLOCK -
 - How to use Multi Cue Lists on EOS
 
 
+
+Reset all fixtures to base : `[Select Active] [at] [out]`OR `[select active] [home] [enter]` OR `[clear] [sneak] [enter]`
+
+[goto cue] [out]
+
